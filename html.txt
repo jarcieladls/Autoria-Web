@@ -1,0 +1,54 @@
+html (hipertext markup language)
+
+- tags do html 5
+ - footer
+ - header
+ - nav
+ - main
+
+tag
+ - <nome>
+ - <footer>
+ - <nav>
+
+ - h1 (título) -> título principal do site -> sitro
+ - h2 (subtítulo) -> conteúdo da página, texto... -> terror
+ - h3 (subtítulo de h2) 
+ - e assim sucessivamente 
+
+tag de abertura e encerramento
+ - <h1> -> abertura
+ - </h1> -> encerramento
+ - <h2>
+ - </h2>
+ - <img>
+ - <p> - rodapé
+ - </p>
+ - <p> - rodapé
+ - </p>
+ - <footer>
+ - </footer>
+
+<!DOCTYPE html>
+<html lang = "pt-BR">
+   <head>
+        <meta charset= "UTF-8">
+        <title>  Sitro    </title>
+   </head>
+   <body>
+        <h1>     Sitro    </h1>
+   </body>
+
+
+
+
+</html>
+
+<body>: todo o conteúdo visível para o usuário
+lang : atributos
+os atributos nunca serão colocados na tag de encerramento, apenas na do início
+Metadados: é uma explicação/contextualização do conteúdo
+
+o código em si está entre os "<>"
+
+- <!-- Comentário -->

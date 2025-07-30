@@ -1,0 +1,150 @@
+.incio {
+  background-color: #ebebf4;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+}
+
+.incio .div {
+  background-color: #ebebf4;
+  width: 1440px;
+  height: 1024px;
+  position: relative;
+}
+
+.incio .overlap {
+  position: absolute;
+  width: 1440px;
+  height: 105px;
+  top: 2px;
+  left: 0;
+  background-color: #2e67ef;
+}
+
+.incio .overlap-group {
+  position: absolute;
+  width: 200px;
+  height: 62px;
+  top: 21px;
+  left: 964px;
+  border-radius: 30px;
+}
+
+.incio .rectangle {
+  position: absolute;
+  width: 200px;
+  height: 62px;
+  top: 0;
+  left: 0;
+  background-color: #d9d9d9;
+  border-radius: 30px;
+}
+
+.incio .text-wrapper {
+  position: absolute;
+  top: 14px;
+  left: 72px;
+  font-family: "Albert Sans-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.incio .overlap-2 {
+  position: absolute;
+  width: 200px;
+  height: 62px;
+  top: 21px;
+  left: 1185px;
+  border-radius: 30px;
+}
+
+.incio .text-wrapper-2 {
+  position: absolute;
+  top: 15px;
+  left: 27px;
+  font-family: "Albert Sans-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.incio .text-wrapper-3 {
+  position: absolute;
+  top: 22px;
+  left: 117px;
+  font-family: "Jaro-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.incio .text-wrapper-4 {
+  position: absolute;
+  top: 26px;
+  left: 880px;
+  font-family: "Material Icons-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.incio .image {
+  width: 75px;
+  height: 75px;
+  top: 15px;
+  left: 21px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.incio .overlap-group-2 {
+  position: absolute;
+  width: 1440px;
+  height: 916px;
+  top: 107px;
+  left: 0;
+  background-image: url(./img/image-2.png);
+  background-size: 100% 100%;
+}
+
+.incio .img {
+  width: 528px;
+  height: 528px;
+  top: 141px;
+  left: 96px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.incio .p {
+  position: absolute;
+  width: 339px;
+  top: 288px;
+  left: 964px;
+  font-family: "Albert Sans-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.incio .line {
+  position: absolute;
+  width: 1px;
+  height: 241px;
+  top: 289px;
+  left: 1303px;
+  object-fit: cover;
+}

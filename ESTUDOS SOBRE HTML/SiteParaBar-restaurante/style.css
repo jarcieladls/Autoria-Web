@@ -1,0 +1,38 @@
+body{
+    background-color: blueviolet;
+    margin-top:  20px;
+    margin-left: 40px;
+    border: 40px salmon;
+    padding: 10px 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    font-family: Arial;
+    font-size: 40px;
+    color: black;
+}
+
+:root {
+    --primary-color: #007BFF; /* Azul para destaque */
+    --secondary-color: #28a745; /* Verde para botões de ação */
+    --text-color: #333; /* Cor principal do texto */
+    --bg-light: #f8f9fa; /* Fundo claro */
+    --bg-dark: #343a40; /* Fundo escuro para rodapé/cabeçalho */
+    --border-color: #ddd; /* Cor da borda */
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: yellow;
+    padding: 15px;
+}
+
+nav {
+    width: 150px;
+    display: flex;
+    justify-content: space-between;
+}

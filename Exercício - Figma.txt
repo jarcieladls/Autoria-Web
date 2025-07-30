@@ -1,0 +1,38 @@
+0
+1 
+2
+3
+4
+5
+6
+7
+8
+9
+a 10
+b 11
+c 12
+d 13
+e 14 
+f 15
+
+99ADF1
+
+9 < A 
+9 < D
+
+9<F
+9>1
+
+A<F
+D>1
+
+A5AAA5
+
+A=A
+5 < A
+
+A=A
+A>5
+
+para criar quadrado/circulo perfeito
+segura shift e faz a forma
