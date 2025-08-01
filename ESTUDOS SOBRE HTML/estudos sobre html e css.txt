@@ -1,0 +1,73 @@
+<a href="drinks.jpg">Veja o cardápio</a>*
+-> cria um link para uma imagem
+
+<hr> 
+-> cria uma l⁯inha abaixo do texto
+
+
+Código 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Drinks</title>
+</head>
+<body>
+    <h1>
+        Bem vindo ao bar do... @nkoji
+        <hr> 
+        <img src="drinks.jpg" alt="">
+    </h1>
+    <p>
+        Junte-se a nós
+    </p>
+    <p2>
+        Localização:
+        Você nos encontrará no centro da cidade.
+    </p2>
+    <p>
+        <a href="drinks.jpg">Veja o cardápio</a>*
+    </p>
+</body>
+</html>
+
+Paragráfos e quebras de linhas
+
+&lt e &gt - permite colocar tags com <> nos textos (conteúdo) do texto
+
+link favicon: permite colocar icone/logo do site na aba aberta do navegador
+(parte superior)
+
+-> primeiro importa a imagem no vs code, e depois cria o link no código
+<link rel="shortcut icon" href="img/lotusbar.png" type="image/x-icon">
+
+<adress> </adress> -> atribui endereço
+
+<u> -> sublinha a palavra/frase
+
+COMO COLOCAR COR NA PÁGINA DIRETO DO CÓDIGO HTML
+
+<style>
+   body {
+       background-color: #ffcdff
+   }
+</style>
+
+<mark> </mark> -> marca o texto que está entre essa tag
+ -> essa em questão marcará apenas de amarelo, mas é possível escolher outras cores, com uma variação dessa mesma tag
+
+<mark style="background-color: aqua;"> Avenida Rio Branco </mark>
+ -> o mark style oferece outras cores para marcar o texto
+
+Para deixar todos os textos que queira que esteja marcado, de uma cor específica, vamos no head e declaramos: 
+
+<style>
+    mark {
+       background-color: #36e5f8
+  
+    }
+
+</style>

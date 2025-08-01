@@ -1,0 +1,64 @@
+header{
+    background-color: blue;
+
+}
+
+header > div {
+    width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+h1{
+    font-size: 3em;
+    color: aqua;
+    margin-top: 0.3em;
+    margin-bottom: 0.3em;
+}
+
+header > div > div {
+    margin-top: 0.1em;
+}
+
+header span {
+    color: #ffffff;
+    font-weight: bold;
+    margin-left: 0.5em;
+}
+
+header button {
+    background-color: aliceblue;
+    padding: 0.5em;
+    border-radius: 1em;
+    font-weight: bold;
+}
+
+nav{
+    background-color: aquamarine;
+
+}
+
+nav > div {
+    width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+nav > div > div{
+    background-color: antiquewhite;
+    display: flex;
+}
+
+nav a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    padding: .5em .3em;
+    display: inline-block;
+}
+
+nav > div > div ul {
+    display: none;
+    list-style: none;
+}

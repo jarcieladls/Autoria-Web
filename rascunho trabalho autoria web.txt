@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <a href="telalogin.html"
+  <title>
+    Química I
+  </title>
+
+  <header>
+    <nav>
+        <button>
+          Entrar
+        </button>
+        <button>
+          Cadastrar-se
+        </button>
+    </nav>
+  </header>
+</head>
+
+<body>
+  <h1>
+     Bem vindo a sua área virtual da disciplina de Química I
+  </h1>
+
+  <footer>
+    <nav> Química I </nav>
+    <nav> Contatos </nav>
+    <nav> ifrn@escolar.ifrn.edu.br </nav>
+  </footer>
+
+  
+
+</body>
+</html>
+
