@@ -1,0 +1,177 @@
+Toda matéria - Professor
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Toda Matéria</title>
+</head>
+
+<body>
+    <header>
+        <div>
+            <h1>Toda matéria</h1>
+            <div>
+                <span>Acelere seu aprendizado</span>
+                <button>Assinar TM +</button>
+                <span>lupa</span>
+                <span>usuário</span>
+            </div>
+        </div>
+    </header>
+    <nav>
+        <div>
+            <a href="">Língua Portuguesa</a>
+            <a href="">Matemática</a>
+            <a href="">História</a>
+            <a href="">Inglês</a>
+            <a href="">Geografia</a>
+            <div>
+                <a href="">Mais Matérias</a>
+                <ul>
+                    <li>Biologia</li>
+                    <li>Química</li>
+                    <li>Física</li>
+                    <li>Todas as Matérias</li>
+                </ul>
+            </div>
+            <div>
+                <div>
+                    <a href="">
+                        <span>teste</span>
+                        ENEM 2025
+                    </a>
+                    <ul>
+                        <li>Exercícios</li>
+                        <li>Corretor de Redação</li>
+                        <li>Conteúdos</li>
+                    </ul>
+                </div>
+                <a href="">
+                    <span>aprovado</span>
+                    Ajudante de Dever de Casa
+                </a>
+            </div>
+        </div>
+    </nav>
+   
+    <footer>
+        <div>
+            <section>
+                <h3>Nossas Matérias</h3>
+                <div>
+                    <ul>
+                        <li>Língua Portuguesa</li>
+                        <li>Matemática</li>
+                        <li>História</li>
+                        <li>Inglês</li>
+                        <li>Geografia</li>
+                    </ul>
+                    <ul>
+                        <li>Biologia</li>
+                        <li>Química</li>
+                        <li>Física</li>
+                        <li>Filosofia</li>
+                        <li>Literatura</li>
+                    </ul>
+                    <ul>
+                        <li>Sociologia</li>
+                        <li>Educação Física</li>
+                        <li>Todas as Matérias</li>
+                        <li>Populares</li>
+                        <li>Últimas Matérias</li>
+                    </ul>
+                </div>
+            </section>
+            <section>
+                <h3>Nossas Ferramentas</h3>
+                <div>
+                    <ul>
+                        <li>ENEM</li>
+                        <li>Exercícios ENEM</li>
+                        <li>Corretor de Redação</li>
+                    </ul>
+                    <ul>
+                        <li>Ajudante de Dever de Casa</li>
+                        <li>Exercícios</li>
+                        <li>Gerador Referências Bibliográficas ABNT</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+    </footer>
+</body>
+
+</html>
+
+
+CSS
+
+header{
+    background-color: blue;
+
+}
+
+header > div {
+    width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+h1{
+    font-size: 3em;
+    color: aqua;
+    margin-top: 0.3em;
+    margin-bottom: 0.3em;
+}
+
+header > div > div {
+    margin-top: 0.1em;
+}
+
+header span {
+    color: #ffffff;
+    font-weight: bold;
+    margin-left: 0.5em;
+}
+
+header button {
+    background-color: aliceblue;
+    padding: 0.5em;
+    border-radius: 1em;
+    font-weight: bold;
+}
+
+nav{
+    background-color: aquamarine;
+
+}
+
+nav > div {
+    width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+nav > div > div{
+    background-color: antiquewhite;
+    display: flex;
+}
+
+nav a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    padding: .5em .3em;
+    display: inline-block;
+}
+
+nav > div > div ul {
+    display: none;
+    list-style: none;
+}
