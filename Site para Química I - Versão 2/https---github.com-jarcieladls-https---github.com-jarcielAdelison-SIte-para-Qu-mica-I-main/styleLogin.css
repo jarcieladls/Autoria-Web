@@ -9,7 +9,6 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-/* Cabeçalho geral */
 header {
   background-color: #0056b3;
   padding: 10px 20px;
@@ -22,7 +21,6 @@ header {
   align-items: center;
 }
 
-/* Título e logos */
 header h1 {
   display: flex;
   align-items: center;
@@ -35,7 +33,6 @@ header h1 img {
   height: auto;
 }
 
-/* Navegação */
 nav ul {
   list-style: none;
   display: flex;
@@ -53,7 +50,6 @@ nav ul li a:hover {
   color: #007bff;
 }
 
-/* Barra de pesquisa */
 .search-container {
   display: flex;
   align-items: center;
